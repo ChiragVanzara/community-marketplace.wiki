@@ -1,6 +1,6 @@
 ## Basic Steps To Follow
 
-1. **Sign Up**: Create an account with basic details, including your college information.
+1. **Sign Up**: Create an account with basic details.
 
 2. **Browse or Sell**: Start exploring listed items or post your items for sale.
 
