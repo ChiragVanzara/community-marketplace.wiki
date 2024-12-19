@@ -1,3 +1,3 @@
-## Home
-## Features
-## How it works
+Home
+Features
+How it works
